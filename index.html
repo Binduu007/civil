@@ -1,0 +1,1345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Civil Engineering & Construction | Professional Building Contractors</title>
+  <meta name="description" content="Professional civil engineering, construction, architectural planning, structural design, residential and commercial building construction services. Contact us for your construction project.">
+  <meta name="keywords" content="civil engineer, construction company, building contractor, house construction, structural design, architectural planning, residential construction, commercial construction, renovation">
+  <meta name="author" content="Your Civil Engineering Firm">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#10243b">
+
+  <meta property="og:title" content="Civil Engineering & Construction">
+  <meta property="og:description" content="Building your vision with quality, precision and trust.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #10243b;
+      --navy-light: #1b3855;
+      --orange: #f47b20;
+      --gold: #ffb45c;
+      --white: #ffffff;
+      --light: #f4f7fa;
+      --text: #243447;
+      --muted: #6d7b8b;
+      --shadow: 0 15px 45px rgba(16,36,59,.10);
+      --radius: 18px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1,h2,h3,h4 {
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.2;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: #0a1929;
+      color: #dce6ef;
+      padding: 9px 0;
+      font-size: 13px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .topbar a { color: var(--gold); }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,.06);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 17px;
+    }
+
+    .logo-icon {
+      width: 45px;
+      height: 45px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--orange);
+      color: white;
+      font-size: 23px;
+    }
+
+    .logo small {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover { color: var(--orange); }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      background: var(--orange);
+      color: white;
+      font-weight: 800;
+      font-size: 13px;
+      border: 2px solid var(--orange);
+      transition: .3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #d95f0b;
+      border-color: #d95f0b;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border-color: rgba(255,255,255,.6);
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--navy);
+      border-color: white;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: var(--navy);
+      color: white;
+      font-size: 24px;
+      border-radius: 8px;
+      padding: 5px 12px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 660px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(8,24,42,.95), rgba(8,24,42,.70), rgba(8,24,42,.28)),
+        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=85') center/cover;
+    }
+
+    .hero-content {
+      max-width: 760px;
+      padding: 100px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 900;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      font-weight: 900;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero p {
+      max-width: 620px;
+      color: #e1e9f0;
+      font-size: 17px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero-note {
+      margin-top: 45px;
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      color: #e7edf3;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero-note span::before {
+      content: "✓";
+      color: var(--gold);
+      margin-right: 8px;
+    }
+
+    /* Common sections */
+    section { padding: 95px 0; }
+
+    .section-heading {
+      max-width: 720px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .section-heading .eyebrow { color: var(--orange); }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-heading p { color: var(--muted); }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+      min-height: 430px;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .image-label {
+      position: absolute;
+      right: -15px;
+      bottom: 25px;
+      background: var(--orange);
+      color: white;
+      padding: 20px 25px;
+      border-radius: 12px;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+
+    .about-content h2 {
+      font-size: clamp(29px, 4vw, 40px);
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .about-content p { color: var(--muted); margin-bottom: 17px; }
+
+    .check-list {
+      list-style: none;
+      margin: 22px 0 28px;
+    }
+
+    .check-list li {
+      margin: 12px 0;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .check-list li::before {
+      content: "✓";
+      display: inline-grid;
+      place-items: center;
+      width: 23px;
+      height: 23px;
+      background: #fff0e5;
+      color: var(--orange);
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    /* Services */
+    .services { background: var(--light); }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 23px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: .35s;
+      border-bottom: 4px solid transparent;
+    }
+
+    .service-card:hover {
+      transform: translateY(-9px);
+      border-bottom-color: var(--orange);
+    }
+
+    .service-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      background: #fff0e5;
+      font-size: 27px;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 13px;
+    }
+
+    .service-card p { color: var(--muted); font-size: 14px; }
+
+    /* Engineer profile */
+    .profile { background: white; }
+
+    .profile-card {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      background: var(--navy);
+      color: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .profile-photo {
+      min-height: 440px;
+      background: #dce4eb;
+    }
+
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+      object-fit: cover;
+    }
+
+    .profile-info { padding: 45px; }
+
+    .profile-info .eyebrow { color: var(--gold); }
+
+    .profile-info h2 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .profile-role {
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .profile-info p { color: #d5e0e9; margin-bottom: 18px; }
+
+    .profile-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 25px 0;
+    }
+
+    .profile-detail {
+      border-left: 3px solid var(--orange);
+      padding-left: 13px;
+    }
+
+    .profile-detail small {
+      display: block;
+      color: #aebfce;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .profile-detail strong { font-size: 14px; }
+
+    /* Education */
+    .education { background: var(--light); }
+
+    .education-card {
+      max-width: 850px;
+      margin: auto;
+      display: flex;
+      gap: 24px;
+      padding: 30px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .education-icon {
+      flex-shrink: 0;
+      width: 65px;
+      height: 65px;
+      border-radius: 14px;
+      background: var(--navy);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+    }
+
+    .education-card h3 { color: var(--navy); margin-bottom: 8px; }
+    .education-card p { color: var(--muted); font-size: 14px; }
+
+    /* Achievements */
+    .achievements {
+      background: linear-gradient(120deg, #10243b, #1b3e5c);
+      color: white;
+    }
+
+    .achievements .section-heading h2 { color: white; }
+    .achievements .section-heading p { color: #cbd8e4; }
+
+    .achievement-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .achievement-box {
+      text-align: center;
+      padding: 30px 15px;
+      border: 1px solid rgba(255,255,255,.15);
+      background: rgba(255,255,255,.06);
+      border-radius: 15px;
+    }
+
+    .achievement-box strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      color: var(--gold);
+      font-size: 36px;
+      margin-bottom: 8px;
+    }
+
+    .achievement-box span { font-size: 13px; color: #d8e3ed; }
+
+    /* Projects */
+    .projects { background: white; }
+
+    .project-card {
+      border-radius: 17px;
+      overflow: hidden;
+      background: white;
+      box-shadow: var(--shadow);
+      transition: .35s;
+    }
+
+    .project-card:hover { transform: translateY(-7px); }
+
+    .project-card img {
+      height: 230px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .project-info { padding: 23px; }
+
+    .project-tag {
+      display: inline-block;
+      color: var(--orange);
+      background: #fff0e5;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .project-info h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 9px;
+    }
+
+    .project-info p { color: var(--muted); font-size: 13px; }
+
+    /* Gallery */
+    .gallery { background: var(--light); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      border-radius: 13px;
+      transition: .35s;
+    }
+
+    .gallery-grid img:hover { transform: scale(1.025); }
+
+    /* Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .process-item { text-align: center; padding: 20px; }
+
+    .process-number {
+      width: 65px;
+      height: 65px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: var(--orange);
+      color: white;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .process-item h3 { color: var(--navy); font-size: 17px; margin-bottom: 10px; }
+    .process-item p { color: var(--muted); font-size: 13px; }
+
+    /* CTA */
+    .cta {
+      padding: 75px 0;
+      background:
+        linear-gradient(90deg, rgba(12,31,52,.95), rgba(12,31,52,.8)),
+        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85') center/cover;
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 { font-size: clamp(29px, 4vw, 43px); margin-bottom: 15px; }
+    .cta p { color: #dce5ee; margin-bottom: 27px; }
+
+    /* Contact */
+    .contact { background: var(--light); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 30px;
+    }
+
+    .contact-info {
+      background: var(--navy);
+      color: white;
+      padding: 35px;
+      border-radius: 18px;
+    }
+
+    .contact-info h3 { font-size: 25px; margin-bottom: 18px; }
+    .contact-info > p { color: #cbd8e4; margin-bottom: 28px; }
+
+    .contact-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin: 23px 0;
+    }
+
+    .contact-line .symbol {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: rgba(255,255,255,.12);
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .contact-line small { color: #b7c8d8; display: block; }
+    .contact-line strong { font-size: 14px; overflow-wrap: anywhere; }
+
+    .contact-form {
+      background: white;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-form h3 { color: var(--navy); font-size: 25px; margin-bottom: 20px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border: 1px solid #dce3e9;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+      background: #fbfcfd;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus,
+    .contact-form select:focus { border-color: var(--orange); }
+
+    .contact-form textarea { min-height: 125px; resize: vertical; }
+
+    .contact-form button { width: 100%; }
+
+    footer {
+      background: #091827;
+      color: #c8d4df;
+      padding: 55px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 35px;
+      margin-bottom: 35px;
+    }
+
+    footer h3, footer h4 { color: white; margin-bottom: 17px; }
+    footer p, footer li { color: #aebdca; font-size: 13px; margin-bottom: 10px; }
+    footer ul { list-style: none; }
+    footer a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.12);
+      padding-top: 20px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .social-link {
+      display: inline-block;
+      color: var(--gold);
+      margin-top: 15px;
+      font-weight: 700;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      width: 57px;
+      height: 57px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #20bd63;
+      color: white;
+      font-size: 27px;
+      box-shadow: 0 8px 25px rgba(0,0,0,.25);
+      transition: .3s;
+    }
+
+    .whatsapp-float:hover { transform: scale(1.1); }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    @media(max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.active { display: flex; }
+      .menu-toggle { display: block; }
+      .navbar > .btn { display: none; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .achievement-grid { grid-template-columns: repeat(2, 1fr); }
+      .two-column { gap: 35px; }
+      .profile-card { grid-template-columns: 280px 1fr; }
+      .profile-info { padding: 30px; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media(max-width: 650px) {
+      section { padding: 70px 0; }
+      .hero { min-height: 620px; }
+      .hero-content { padding: 75px 0; }
+      .hero p { font-size: 15px; }
+      .two-column, .contact-grid, .profile-card { grid-template-columns: 1fr; }
+      .about-image img { height: 310px; }
+      .image-label { right: 10px; }
+      .cards, .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-grid img { height: 230px; }
+      .profile-photo, .profile-photo img { min-height: 330px; height: 330px; }
+      .profile-info { padding: 27px 23px; }
+      .profile-details { grid-template-columns: 1fr 1fr; }
+      .achievement-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: 1fr 1fr; gap: 5px; }
+      .education-card { flex-direction: column; padding: 24px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+      .hero-actions .btn { width: 100%; }
+    }
+
+    @media(max-width: 380px) {
+      .achievement-grid, .process-grid { grid-template-columns: 1fr; }
+      .profile-details { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Your Civil Engineering Firm",
+    "description": "Civil engineering, building construction, structural design and renovation services.",
+    "telephone": "+91-9011467516",
+    "sameAs": [
+      "https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng=="
+    ],
+    "areaServed": "Your City, Maharashtra, India",
+    "priceRange": "Contact for quotation"
+  }
+  </script>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Professional Civil Engineering & Construction Services</span>
+      <span>Call us: <a href="tel:9011467516">+91 90114 67516</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="logo">
+        <span class="logo-icon">⌂</span>
+        <span>YOUR FIRM NAME<small>CIVIL ENGINEERING & CONSTRUCTION</small></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#profile">Engineer</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn">Get a Free Consultation</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="eyebrow">Engineering Excellence • Trusted Construction</div>
+          <h1>Building Your Vision.<br><span>Creating Your Future.</span></h1>
+          <p>
+            We deliver professional civil engineering and construction solutions
+            with a focus on quality workmanship, smart planning, structural
+            precision and customer satisfaction.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn">Explore Our Projects →</a>
+            <a href="tel:9011467516" class="btn btn-outline">☎ Call Now</a>
+          </div>
+          <div class="hero-note">
+            <span>Quality Construction</span>
+            <span>Professional Planning</span>
+            <span>Reliable Execution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container two-column">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85" alt="Modern commercial building construction and architecture" loading="lazy">
+          <div class="image-label">Building With Trust</div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="eyebrow">About Our Company</div>
+          <h2>Turning Construction Ideas Into Reality</h2>
+          <p>
+            Welcome to <strong>YOUR FIRM NAME</strong>, a civil engineering and
+            construction firm committed to delivering dependable construction
+            solutions. We combine technical knowledge, thoughtful planning and
+            quality-focused execution.
+          </p>
+          <p>
+            From initial consultation and planning to construction and final
+            handover, our goal is to make every project a strong and lasting
+            structure.
+          </p>
+
+          <ul class="check-list">
+            <li>Residential and commercial construction</li>
+            <li>Architectural and structural planning</li>
+            <li>Quality materials and workmanship</li>
+            <li>Project supervision and management</li>
+            <li>Transparent communication with clients</li>
+          </ul>
+          <a href="#contact" class="btn">Discuss Your Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">What We Do</div>
+          <h2>Our Professional Services</h2>
+          <p>Comprehensive civil engineering and construction services for residential, commercial and infrastructure projects.</p>
+        </div>
+
+        <div class="cards">
+          <article class="service-card reveal">
+            <div class="service-icon">🏠</div>
+            <h3>Residential Construction</h3>
+            <p>House construction, bungalow projects, residential buildings and complete home development solutions.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🏢</div>
+            <h3>Commercial Construction</h3>
+            <p>Construction solutions for offices, shops, commercial complexes and business spaces.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📐</div>
+            <h3>Architectural Planning</h3>
+            <p>Building layouts, floor plans, space planning and practical architectural design services.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🏗️</div>
+            <h3>Structural Design</h3>
+            <p>Structural engineering and design coordination for safe, efficient and durable buildings.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🔨</div>
+            <h3>Renovation & Remodeling</h3>
+            <p>Building renovation, repair, extensions, remodeling and improvement projects.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📋</div>
+            <h3>Estimation & Supervision</h3>
+            <p>Construction estimates, quantity calculations, project monitoring and site supervision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINEER PROFILE -->
+    <section class="profile" id="profile">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Meet Our Professional</div>
+          <h2>Engineer Profile</h2>
+          <p>Technical knowledge, practical experience and a commitment to quality construction.</p>
+        </div>
+
+        <div class="profile-card reveal">
+          <div class="profile-photo">
+            <!-- Replace this image with the actual engineer's portrait -->
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85" alt="Civil engineer professional profile portrait" loading="lazy">
+          </div>
+
+          <div class="profile-info">
+            <div class="eyebrow">Founder / Civil Engineer</div>
+            <h2>ENGINEER FULL NAME</h2>
+            <div class="profile-role">Civil Engineer | Construction Consultant</div>
+
+            <p>
+              A dedicated civil engineering professional with a passion for
+              construction, building design, project planning and delivering
+              quality-focused solutions. Committed to professional ethics,
+              technical accuracy and client satisfaction.
+            </p>
+
+            <div class="profile-details">
+              <div class="profile-detail">
+                <small>Qualification</small>
+                <strong>B.E. / B.Tech Civil Engineering</strong>
+              </div>
+              <div class="profile-detail">
+                <small>Experience</small>
+                <strong>YOUR EXPERIENCE</strong>
+              </div>
+              <div class="profile-detail">
+                <small>Specialization</small>
+                <strong>Construction & Design</strong>
+              </div>
+              <div class="profile-detail">
+                <small>Location</small>
+                <strong>Your City, Maharashtra</strong>
+              </div>
+            </div>
+
+            <a href="tel:9011467516" class="btn">Contact the Engineer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Academic Background</div>
+          <h2>Education & Qualifications</h2>
+          <p>Professional education and technical qualifications.</p>
+        </div>
+
+        <div class="education-card reveal">
+          <div class="education-icon">🎓</div>
+          <div>
+            <h3>Bachelor of Engineering / Technology in Civil Engineering</h3>
+            <p><strong>Institution:</strong> YOUR COLLEGE / UNIVERSITY NAME</p>
+            <p><strong>Year:</strong> YOUR PASSING YEAR</p>
+            <p><strong>Additional Qualifications:</strong> Add relevant certifications, software training, technical courses or professional registrations here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="achievements" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Our Journey</div>
+          <h2>Achievements & Milestones</h2>
+          <p>Showcase your verified professional experience, completed projects and recognitions.</p>
+        </div>
+
+        <div class="achievement-grid">
+          <div class="achievement-box reveal">
+            <strong>XX+</strong>
+            <span>Completed Projects</span>
+          </div>
+          <div class="achievement-box reveal">
+            <strong>XX+</strong>
+            <span>Years of Experience</span>
+          </div>
+          <div class="achievement-box reveal">
+            <strong>XX+</strong>
+            <span>Satisfied Clients</span>
+          </div>
+          <div class="achievement-box reveal">
+            <strong>XX</strong>
+            <span>Awards & Recognitions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Our Portfolio</div>
+          <h2>Successfully Completed Works</h2>
+          <p>Explore our construction portfolio and examples of our project experience.</p>
+        </div>
+
+        <div class="cards">
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern residential house construction project" loading="lazy">
+            <div class="project-info">
+              <span class="project-tag">Residential</span>
+              <h3>Residential House Project</h3>
+              <p><strong>Location:</strong> YOUR PROJECT LOCATION</p>
+              <p><strong>Scope:</strong> Planning, construction and finishing.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Modern commercial building architecture project" loading="lazy">
+            <div class="project-info">
+              <span class="project-tag">Commercial</span>
+              <h3>Commercial Building Project</h3>
+              <p><strong>Location:</strong> YOUR PROJECT LOCATION</p>
+              <p><strong>Scope:</strong> Building execution and site supervision.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85" alt="Architectural planning and building design project" loading="lazy">
+            <div class="project-info">
+              <span class="project-tag">Design & Planning</span>
+              <h3>Architectural Design Project</h3>
+              <p><strong>Location:</strong> YOUR PROJECT LOCATION</p>
+              <p><strong>Scope:</strong> Layout planning and design coordination.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Project Gallery</div>
+          <h2>Construction & Site Gallery</h2>
+          <p>Add real photographs of your construction sites, completed buildings, team and engineering work.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <img class="reveal" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=85" alt="Construction workers working at a building site" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=800&q=85" alt="Concrete building construction work" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=800&q=85" alt="Civil engineering construction structure" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&w=800&q=85" alt="Building exterior architecture" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=800&q=85" alt="Modern building architectural details" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1599809275671-b5942cabc7a2?auto=format&fit=crop&w=800&q=85" alt="Completed modern building project" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">How We Work</div>
+          <h2>Our Construction Process</h2>
+          <p>A clear and organized approach to help manage your construction project.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-item reveal">
+            <div class="process-number">01</div>
+            <h3>Consultation</h3>
+            <p>Understand your requirements, goals, budget and site conditions.</p>
+          </div>
+          <div class="process-item reveal">
+            <div class="process-number">02</div>
+            <h3>Planning & Design</h3>
+            <p>Prepare suitable plans, estimates and project details.</p>
+          </div>
+          <div class="process-item reveal">
+            <div class="process-number">03</div>
+            <h3>Construction</h3>
+            <p>Coordinate execution, quality checks and project supervision.</p>
+          </div>
+          <div class="process-item reveal">
+            <div class="process-number">04</div>
+            <h3>Final Handover</h3>
+            <p>Review completed work and coordinate the final handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+      <div class="container reveal">
+        <div class="eyebrow">Let's Build Together</div>
+        <h2>Planning Your Dream Project?</h2>
+        <p>Get in touch with us to discuss your construction requirements.</p>
+        <a href="tel:9011467516" class="btn">☎ Call +91 90114 67516</a>
+        <a href="https://wa.me/919011467516" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Us</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Contact Our Construction Team</h2>
+          <p>Have a project in mind? Contact us for more information and a consultation.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Let's Talk About Your Project</h3>
+            <p>We would be happy to understand your requirements and discuss suitable solutions.</p>
+
+            <div class="contact-line">
+              <div class="symbol">☎</div>
+              <div>
+                <small>Phone Number</small>
+                <strong><a href="tel:9011467516">+91 90114 67516</a></strong>
+              </div>
+            </div>
+
+            <div class="contact-line">
+              <div class="symbol">✉</div>
+              <div>
+                <small>Instagram</small>
+                <strong><a href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener">Visit Our Instagram Profile</a></strong>
+              </div>
+            </div>
+
+            <div class="contact-line">
+              <div class="symbol">📍</div>
+              <div>
+                <small>Office Location</small>
+                <strong>YOUR CITY, MAHARASHTRA, INDIA</strong>
+              </div>
+            </div>
+
+            <div class="contact-line">
+              <div class="symbol">🕒</div>
+              <div>
+                <small>Working Hours</small>
+                <strong>Monday – Saturday | Add Your Timings</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <h3>Send a Project Enquiry</h3>
+
+            <div class="form-row">
+              <input type="text" id="customerName" placeholder="Your Full Name" required>
+              <input type="tel" id="customerPhone" placeholder="Your Phone Number" required>
+            </div>
+
+            <input type="text" id="projectLocation" placeholder="Project Location">
+
+            <select id="projectType" required>
+              <option value="">Select Project Type</option>
+              <option>Residential Construction</option>
+              <option>Commercial Construction</option>
+              <option>Architectural Planning</option>
+              <option>Structural Design</option>
+              <option>Renovation</option>
+              <option>Estimation & Supervision</option>
+              <option>Other Enquiry</option>
+            </select>
+
+            <textarea id="projectMessage" placeholder="Tell us about your project requirements..." required></textarea>
+
+            <button type="submit" class="btn">Send Enquiry on WhatsApp →</button>
+            <p style="font-size:12px;color:#788695;margin-top:12px;">
+              This form opens WhatsApp with your enquiry. It does not store submissions on this website.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>YOUR FIRM NAME</h3>
+          <p>Professional civil engineering and construction services focused on quality, reliability and thoughtful project execution.</p>
+          <a class="social-link" href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener">Instagram Profile ↗</a>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#profile">Engineer Profile</a></li>
+            <li><a href="#projects">Completed Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Details</h4>
+          <p>Phone: <a href="tel:9011467516">+91 90114 67516</a></p>
+          <p>Location: Your City, Maharashtra, India</p>
+          <p><a href="https://wa.me/919011467516" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> YOUR FIRM NAME. All Rights Reserved.
+        <br>Designed for professional civil engineering and construction services.
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float"
+     href="https://wa.me/919011467516"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat with us on WhatsApp">☏</a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    // Reveal sections during scrolling
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(element => {
+      revealObserver.observe(element);
+    });
+
+    // WhatsApp enquiry form
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const location = document.getElementById('projectLocation').value.trim();
+      const type = document.getElementById('projectType').value;
+      const message = document.getElementById('projectMessage').value.trim();
+
+      if (!name || !phone || !type || !message) {
+        alert('Please complete all required fields.');
+        return;
+      }
+
+      const enquiry =
+        `Hello, I would like to enquire about your civil engineering and construction services.\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Project Location: ${location || 'Not specified'}\n` +
+        `Project Type: ${type}\n` +
+        `Requirements: ${message}`;
+
+      const whatsappURL = 'https://wa.me/919011467516?text=' + encodeURIComponent(enquiry);
+      window.open(whatsappURL, '_blank', 'noopener');
+    });
+
+    // Dynamic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
